@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "meals": [
+    {
+      "meal_name": "Morning Coffee",
+      "calories_kcal": 120.0
+    },
+    {
+      "meal_name": "Porridge",
+      "calories_kcal": 366.1
+    },
+    {
+      "meal_name": "Egg Fried Rice",
+      "calories_kcal": 483.4
+    },
+    {
+      "meal_name": "Sugar-Free T\u00far\u00f3 Rudi",
+      "calories_kcal": 120.0
+    },
+    {
+      "meal_name": "Bolognese Pasta",
+      "calories_kcal": 875.1
+    }
+  ],
+  "total": {
+    "calories_kcal": 1964.6
+  }
+}

@@ -595,3 +595,113 @@
      |------+---------+-----------+-------+-----------+-------------+---------+--------------|
      | 98.6 |       6 |       0.0 |    51 |       8.0 |           0 |      48 |         -299 |
      |------+---------+-----------+-------+-----------+-------------+---------+--------------|
+*** <2026-11-28 Sat>
+**** ToDo [26%]
+***** Routine [29%]
+****** Morning [43%]
+******* FAILED Rhythm routine
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Warmup
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Breakfast
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Commit time.org
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Meditation
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Make bed
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Check deneb
+        SCHEDULED: <2026-11-28 Sat>
+****** Evening [0%]
+******* FAILED Wash dishes
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Bathroom
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Reading
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Stretch
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Meditation
+        SCHEDULED: <2026-11-28 Sat>
+****** Cat [75%]
+******* DONE Fresh water
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Clean litterbox
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Play with cat
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Train cat
+        SCHEDULED: <2026-11-28 Sat>
+****** Biochemistry [25%]
+******* FAILED Drink 3L water
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Kreatin
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Take pills morning
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Take pills evening
+        SCHEDULED: <2026-11-28 Sat>
+****** Higiene [0%]
+******* FAILED Shower
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Wash teeth
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Floss
+        SCHEDULED: <2026-11-28 Sat>
+***** Outside activities [0%]
+***** Current ToDos [50%]
+****** ToDos for the day [0%]
+******* FAILED Clean up
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Work on time manager
+        SCHEDULED: <2026-11-28 Sat>
+****** Recurring [50%]
+******* FAILED Read IT book
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Record gameplay
+        SCHEDULED: <2026-11-28 Sat>
+****** Discipline [75%]
+******* FAILED Get up early
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Cook
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Eat vegetables
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE No unnecessary spending
+        SCHEDULED: <2026-11-28 Sat>
+****** Practice [25%]
+******* FAILED Kenjutsu routine
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Juggling routine
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Piano practice
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Age of Empires 4 practice
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Sim racing practice
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Tsumego practice
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Kanji writing practice
+        SCHEDULED: <2026-11-28 Sat>
+******* FAILED Anki practice
+        SCHEDULED: <2026-11-28 Sat>
+****** Videos [100%]
+******* DONE Upload video
+        SCHEDULED: <2026-11-28 Sat>
+******* DONE Render video
+        SCHEDULED: <2026-11-28 Sat>
+**** Food [1965kCal]
+     - Morning Coffee (120kCal)
+     - Porridge (366kCal)
+     - Egg Fried Rice (483kCal)
+     - Sugar-Free Túró Rudi (120kCal)
+     - Bolognese Pasta (875kCal)
+**** Workout [0kCal]
+**** Stat table
+     |------+---------+-----------+-------+-----------+-------------+---------+--------------|
+     |   Kg | Tobacco | Km driven | Steps | Sleep hrs | Workout min | Goals % | kCal balance |
+     |------+---------+-----------+-------+-----------+-------------+---------+--------------|
+     | 99.3 |       8 |       0.0 |     0 |       8.0 |           0 |      26 |          -18 |
+     |------+---------+-----------+-------+-----------+-------------+---------+--------------|

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-28",
+  "athlete": {
+    "weight_kg": 99.3,
+    "fat_free_mass_kg": 74.7,
+    "bmr_kcal": 1983
+  },
+  "workouts": [],
+  "daily_step_count": 0,
+  "step_count_calorie_burn": {
+    "walking_kcal": 0
+  },
+  "total_daily_active_calories": {
+    "gross_total_kcal": 0
+  }
+}
