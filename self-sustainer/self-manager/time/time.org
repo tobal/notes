@@ -705,3 +705,116 @@
      |------+---------+-----------+-------+-----------+-------------+---------+--------------|
      | 99.3 |       8 |       0.0 |     0 |       8.0 |           0 |      26 |          -18 |
      |------+---------+-----------+-------+-----------+-------------+---------+--------------|
+*** <2026-11-29 Sun>
+**** ToDo [49%]
+***** Routine [26%]
+****** Morning [14%]
+******* FAILED Rhythm routine
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Warmup
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Breakfast
+        SCHEDULED: <2026-11-29 Sun>
+******* DONE Commit time.org
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Meditation
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Make bed
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Check deneb
+        SCHEDULED: <2026-11-29 Sun>
+****** Evening [0%]
+******* FAILED Wash dishes
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Bathroom
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Reading
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Stretch
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Meditation
+        SCHEDULED: <2026-11-29 Sun>
+****** Cat [50%]
+******* DONE Fresh water
+        SCHEDULED: <2026-11-29 Sun>
+******* DONE Clean litterbox
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Play with cat
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Train cat
+        SCHEDULED: <2026-11-29 Sun>
+****** Biochemistry [0%]
+******* FAILED Drink 3L water
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Kreatin
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Take pills morning
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Take pills evening
+        SCHEDULED: <2026-11-29 Sun>
+****** Higiene [67%]
+******* DONE Shower
+        SCHEDULED: <2026-11-29 Sun>
+******* DONE Wash teeth
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Floss
+        SCHEDULED: <2026-11-29 Sun>
+***** Outside activities [100%]
+****** DONE Kenjutsu training
+       SCHEDULED: <2026-11-29 Sun>
+***** Current ToDos [22%]
+****** ToDos for the day [0%]
+******* FAILED Clean up
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Work on time manager
+        SCHEDULED: <2026-11-29 Sun>
+****** Recurring [0%]
+******* FAILED Read IT book
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Record gameplay
+        SCHEDULED: <2026-11-29 Sun>
+****** Discipline [50%]
+******* DONE Get up early
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Cook
+        SCHEDULED: <2026-11-29 Sun>
+******* DONE Eat vegetables
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED No unnecessary spending
+        SCHEDULED: <2026-11-29 Sun>
+****** Practice [12%]
+******* FAILED Kenjutsu routine
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Juggling routine
+        SCHEDULED: <2026-11-29 Sun>
+******* DONE Piano practice
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Age of Empires 4 practice
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Sim racing practice
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Tsumego practice
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Kanji writing practice
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Anki practice
+        SCHEDULED: <2026-11-29 Sun>
+****** Videos [50%]
+******* DONE Upload video
+        SCHEDULED: <2026-11-29 Sun>
+******* FAILED Render video
+        SCHEDULED: <2026-11-29 Sun>
+**** Food [1760kCal]
+     - Morning Coffee (120kCal)
+     - Protein Túró Rudi (140kCal)
+     - Roasted Goose Drumstick with Smashed Potatoes & Red Cabbage (920kCal)
+     - 2 Small Tacos (320kCal)
+     - Small Slice of Cake (260kCal)
+**** Workout [682kCal]
+     - kenjutsu training (90 min, 520 kCal)
+**** Stat table
+     |------+---------+-----------+-------+-----------+-------------+---------+--------------|
+     |   Kg | Tobacco | Km driven | Steps | Sleep hrs | Workout min | Goals % | kCal balance |
+     |------+---------+-----------+-------+-----------+-------------+---------+--------------|
+     | 98.9 |       6 |     443.0 |  3297 |       6.0 |          90 |      49 |         -905 |
+     |------+---------+-----------+-------+-----------+-------------+---------+--------------|

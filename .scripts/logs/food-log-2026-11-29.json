@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "meals": [
+    {
+      "meal_name": "Morning Coffee",
+      "calories_kcal": 120.0
+    },
+    {
+      "meal_name": "Protein T\u00far\u00f3 Rudi",
+      "calories_kcal": 140.0
+    },
+    {
+      "meal_name": "Roasted Goose Drumstick with Smashed Potatoes & Red Cabbage",
+      "calories_kcal": 920.0
+    },
+    {
+      "meal_name": "2 Small Tacos",
+      "calories_kcal": 320.0
+    },
+    {
+      "meal_name": "Small Slice of Cake",
+      "calories_kcal": 260.0
+    }
+  ],
+  "total": {
+    "calories_kcal": 1760.0
+  }
+}

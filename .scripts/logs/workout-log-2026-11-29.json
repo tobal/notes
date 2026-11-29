@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-29",
+  "athlete": {
+    "weight_kg": 98.9,
+    "fat_free_mass_kg": 74.7,
+    "bmr_kcal": 1983
+  },
+  "workouts": [
+    {
+      "type": "kenjutsu training",
+      "duration_minutes": 90,
+      "estimated_calorie_burn": {
+        "gross_kcal": 520,
+        "net_kcal": 450,
+        "epoc_afterburn_kcal": 30
+      }
+    }
+  ],
+  "daily_step_count": 3297,
+  "step_count_calorie_burn": {
+    "walking_kcal": 162
+  },
+  "total_daily_active_calories": {
+    "gross_total_kcal": 682
+  }
+}
